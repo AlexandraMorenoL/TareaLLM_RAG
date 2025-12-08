@@ -1,0 +1,6 @@
+Retrieval-Augmented Generation (RAG) es una técnica que combina modelos de lenguaje grandes
+con fuentes de conocimiento externas. En lugar de depender solo de los parámetros internos
+del modelo, un sistema RAG recupera documentos relevantes desde una base de datos o vector store
+y usa ese contexto como entrada adicional al modelo para generar respuestas más precisas y fundamentadas.
+Usando LangChain y Pinecone podemos implementar un sistema RAG donde LangChain se encarga de la
+orquestación y Pinecone almacena los embeddings para realizar búsquedas por similitud.
